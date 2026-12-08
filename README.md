@@ -70,7 +70,7 @@ SELECT aoa, l_d, note FROM runs WHERE study_id = 1 ORDER BY run_id;
 Requirements: Docker, an Anthropic API key.
  
 ```bash
-git clone https://github.com/<user>/cfd-llm-agent.git
+git clone https://github.com/Albert9930/cfd-llm-agent.git
 cd cfd-llm-agent
 echo "ANTHROPIC_API_KEY=sk-ant-..." > .env
 docker build -t cfd-agent .
